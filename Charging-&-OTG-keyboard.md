@@ -1,5 +1,3 @@
-# Charging & OTG keyboard
-
 Using Timur kernel it's working, but I have some more work to do.
 
 Limitations:
