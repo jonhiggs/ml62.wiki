@@ -1,0 +1,1 @@
+You can make a kind of glue by desolving a brick in acetone (found in nail polish remover), then scratching off the plastic and using like putty.
