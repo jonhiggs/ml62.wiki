@@ -5,4 +5,3 @@ Limitations:
 
 To try:
 - Patching Cyanogenmod kernel with Timurs changes.
-- Use a more powerful charger because 700mA isn't enough.
