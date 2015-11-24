@@ -1,1 +1,1 @@
-You can make a kind of glue by desolving a brick in acetone (found in nail polish remover), then scratching off the plastic and using like putty. You can build up the plastic or bond two pieces together. It takes a few minutes to soften the surface and your good to go.
+You can make a kind of glue by desolving a brick in acetone (found in nail polish remover), then scratching off the plastic and using like putty. You can build up the plastic or bond two pieces together. It takes a few minutes to soften the surface and you're good to go.
